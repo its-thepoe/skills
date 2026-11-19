@@ -106,6 +106,7 @@
     "meta/root-cause-analysis",
     "agent/screenshot",
     "agent/security-audit",
+    "agent/web-image-performance",
     "design/seo-audit",
     "web-design/skeuomorphic-ui",
     "web-design/solar-duotone-bold",

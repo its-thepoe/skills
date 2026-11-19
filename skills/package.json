@@ -123,6 +123,7 @@
     "@its-thepoe/root-cause-analysis": "1.0.1",
     "@its-thepoe/screenshot": "1.0.0",
     "@its-thepoe/security-audit": "1.0.0",
+    "@its-thepoe/web-image-performance": "1.0.0",
     "@its-thepoe/seo-audit": "1.0.0",
     "@its-thepoe/skeuomorphic-ui": "1.0.0",
     "@its-thepoe/solar-duotone-bold": "1.0.0",

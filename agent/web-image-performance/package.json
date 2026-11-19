@@ -1,0 +1,28 @@
+{
+  "name": "@its-thepoe/web-image-performance",
+  "version": "1.0.0",
+  "description": "Agent Skill: evidence-based diagnosis and implementation of web image loading performance.",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "web-performance",
+    "image-optimization",
+    "nextjs",
+    "cdn"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "package.json"
+  ],
+  "exports": {
+    ".": "./SKILL.md",
+    "./skill": "./SKILL.md",
+    "./SKILL.md": "./SKILL.md"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/its-thepoe/skills.git",
+    "directory": "agent/web-image-performance"
+  }
+}

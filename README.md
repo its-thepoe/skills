@@ -59,6 +59,10 @@ critique, concept comparison, and prototyping guidance. Install it directly from
 GitHub with `npx skills@latest add its-thepoe/skills --skill jony-ive`; no
 individual npm package is required.
 
+[web-image-performance](agent/web-image-performance/) diagnoses slow, missing,
+oversized, and burst-loaded website images. Install it from GitHub with
+`npx skills@latest add its-thepoe/skills --skill web-image-performance`.
+
 For skills published through npm, use the package-specific commands below:
 
 | Skill | Command |

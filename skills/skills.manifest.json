@@ -596,6 +596,11 @@
       "path": "agent/video-to-superprompt"
     },
     {
+      "name": "web-image-performance",
+      "package": "@its-thepoe/web-image-performance",
+      "path": "agent/web-image-performance"
+    },
+    {
       "name": "webgl-3d-object",
       "package": "@its-thepoe/webgl-3d-object",
       "path": "web-design/webgl-3d-object"
