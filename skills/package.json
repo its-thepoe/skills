@@ -1,6 +1,6 @@
 {
   "name": "@its-thepoe/skills",
-  "version": "1.0.28",
+  "version": "1.0.29",
   "description": "Orchestrator CLI to install, check, sync, and remove @its-thepoe Agent Skills (Codex, Cursor, Claude Code, OpenCode, Windsurf).",
   "license": "MIT",
   "type": "module",
@@ -24,6 +24,7 @@
   "dependencies": {
     "@its-thepoe/aave-glass": "1.0.0",
     "@its-thepoe/agency-grid-layout-minimal": "1.0.0",
+    "@its-thepoe/ai-seo": "1.0.0",
     "@its-thepoe/alt-text": "1.0.1",
     "@its-thepoe/animation-on-scroll": "1.0.0",
     "@its-thepoe/animation-systems": "1.0.0",

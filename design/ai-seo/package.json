@@ -1,0 +1,30 @@
+{
+  "name": "@its-thepoe/ai-seo",
+  "version": "1.0.0",
+  "description": "Agent Skill: ai-seo.",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-seo",
+    "aeo",
+    "geo",
+    "answer-engine-optimization",
+    "generative-engine-optimization"
+  ],
+  "files": [
+    "README.md",
+    "SKILL.md",
+    "agents/",
+    "references/",
+    "package.json"
+  ],
+  "exports": {
+    ".": "./SKILL.md",
+    "./SKILL.md": "./SKILL.md"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/its-thepoe/skills.git",
+    "directory": "design/ai-seo"
+  }
+}

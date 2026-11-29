@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Search Optimization"
+  short_description: "Improve product visibility in answer engines"
+  default_prompt: "Audit and improve this product's AEO visibility using the ai-seo skill."

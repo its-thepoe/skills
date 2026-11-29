@@ -16,6 +16,11 @@
       "path": "agent/agentic-design-engineering"
     },
     {
+      "name": "ai-seo",
+      "package": "@its-thepoe/ai-seo",
+      "path": "design/ai-seo"
+    },
+    {
       "name": "alt-text",
       "package": "@its-thepoe/alt-text",
       "path": "media/alt-text"

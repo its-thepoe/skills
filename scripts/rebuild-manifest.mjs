@@ -16,6 +16,7 @@ const bucketTags = {
 };
 
 const nameTags = {
+  "ai-seo": ["aeo", "geo", "seo", "answer-engine-optimization", "marketing"],
   "figma-plugin-builder": ["figma"],
   "framer-agents": ["framer"],
   "framer-code-components-overrides": ["framer"],
